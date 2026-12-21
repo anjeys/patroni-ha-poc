@@ -1,6 +1,6 @@
 {
   "schema": "patroni.versions.v1",
-  "created_at": "2026-12-14T19:47:34+00:00",
+  "created_at": "2026-12-21T11:01:30+00:00",
   "pins": {
     "postgresql_version": 18,
     "postgresql_package_version": "18.*",
@@ -29,9 +29,9 @@
       "backup": "18.7-1.pgdg24.04+5"
     },
     "patroni": {
-      "node1": "4.1.5-3.pgdg24.04+1",
-      "node2": "4.1.5-3.pgdg24.04+1",
-      "node3": "4.1.5-3.pgdg24.04+1"
+      "node1": "4.1.6-2.pgdg24.04+1",
+      "node2": "4.1.6-2.pgdg24.04+1",
+      "node3": "4.1.6-2.pgdg24.04+1"
     },
     "pgbackrest": {
       "node1": "2.60.1-1.pgdg24.04+1",
@@ -45,8 +45,8 @@
       "node3": "2.9.10-1.pgdg24.04+1"
     },
     "pgbouncer": {
-      "balancer": "1.26.1-1.pgdg24.04+1",
-      "balancer2": "1.26.1-1.pgdg24.04+1"
+      "balancer": "1.26.2-1.pgdg24.04+1",
+      "balancer2": "1.26.2-1.pgdg24.04+1"
     },
     "haproxy": {
       "balancer": "2.8.30-0ubuntu0.24.04.2",
