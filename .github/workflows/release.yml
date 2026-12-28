@@ -24,7 +24,7 @@ jobs:
           set -euo pipefail
           { echo "Evidence snapshot committed at this tag (docs/evidence/):"; echo;
             cat docs/evidence/SUMMARY.md 2>/dev/null || echo "(no SUMMARY.md yet)"; } > body.md
-      - uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5  # v3.0.6
+      - uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5  # v3.1.1
         with:
           body_path: body.md
           files: docs/evidence/*.json
