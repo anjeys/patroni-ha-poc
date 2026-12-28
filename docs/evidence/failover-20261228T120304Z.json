@@ -1,13 +1,13 @@
 {
   "schema": "patroni.drill.failover.v2",
-  "created_at": "2026-12-21T11:02:21+00:00",
+  "created_at": "2026-12-28T12:03:05+00:00",
   "method": "docker kill -s KILL",
   "old_leader": "node1",
-  "new_leader": "node3",
-  "seconds_to_new_leader": 22,
-  "seconds_to_first_write": 38,
+  "new_leader": "node2",
+  "seconds_to_new_leader": 32,
+  "seconds_to_first_write": 32,
   "write_path": "vip:6432 (pgbouncer, server TLS) -> haproxy:5000 -> primary",
-  "marker": "failover-1797850898-11150",
+  "marker": "failover-1798459348-17521",
   "marker_survived": true,
   "old_leader_rejoined": true,
   "watchdog": {
